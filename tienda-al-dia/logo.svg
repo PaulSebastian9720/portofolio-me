@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Tienda al Día">
+  <rect width="1024" height="1024" fill="#12664f"/>
+  <!-- toldo -->
+  <path d="M232 232h560l72 176H160z" fill="#ffc857"/>
+  <path d="M160 408h141a70.5 70.5 0 0 1-141 0zm141 0h141a70.5 70.5 0 0 1-141 0zm141 0h141a70.5 70.5 0 0 1-141 0zm141 0h141a70.5 70.5 0 0 1-141 0zm141 0h140a70 70 0 0 1-140 0z" fill="#f4a72c"/>
+  <!-- local -->
+  <path d="M216 500h592v316a24 24 0 0 1-24 24H240a24 24 0 0 1-24-24z" fill="#ffffff"/>
+  <!-- visto: al día -->
+  <path d="M376 668l94 94 178-182" fill="none" stroke="#12664f" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
